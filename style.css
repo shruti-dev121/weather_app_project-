@@ -1,0 +1,56 @@
+.class1 {
+        background: rgba(0, 0, 0, 0.3);
+     width: 400px;
+    height: 400px;
+    padding: 160px;
+    margin: 200px auto;
+    border-radius: 20px;
+    border: 10px solid #ccd8e0;
+}
+.class2{
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.class3{
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+#cityInput {
+    background: rgba(54, 51, 51, 0.5);
+    display: block;
+    width: 380px;
+    height: 50px;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    margin: 10px auto;
+    font-size: 16px;
+}
+#getWeatherBtn{
+    display: block;
+    height: 30px;
+    background-color: rgb(255, 255, 255);
+    border: none;
+    cursor: pointer;
+    margin: 25px auto;
+    padding: 8px;
+    border-radius: 10px;
+}
+#weatherResult{
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 20px;
+}
+#bgVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
